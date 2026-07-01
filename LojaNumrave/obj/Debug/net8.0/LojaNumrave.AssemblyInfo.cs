@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LojaNumrave")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c92bdef520a342e8b162d95d67d40de699d1cee1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("LojaNumrave")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LojaNumrave")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj": {}
+    "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj": {
+    "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj",
+        "projectUniqueName": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj",
         "projectName": "LojaNumrave",
-        "projectPath": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj",
+        "projectPath": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\LojaNumrave.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\obj\\",
+        "outputPath": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

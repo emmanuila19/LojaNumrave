@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0473CBA0-2F83-48F4-A42E-9B8B30C3FDA5}|LojaNumrave\\LojaNumrave.csproj|c:\\users\\user\\onedrive\\desktop\\lojanumrave\\lojanumrave\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0473CBA0-2F83-48F4-A42E-9B8B30C3FDA5}|LojaNumrave\\LojaNumrave.csproj|c:\\users\\user\\onedrive\\desktop\\kursia2\\lojanumrave\\lojanumrave\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0473CBA0-2F83-48F4-A42E-9B8B30C3FDA5}|LojaNumrave\\LojaNumrave.csproj|solutionrelative:lojanumrave\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -32,11 +32,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\Program.cs",
               "RelativeDocumentMoniker": "LojaNumrave\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\LojaNumrave\\LojaNumrave\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\KursiA2\\LojaNumrave\\LojaNumrave\\Program.cs",
               "RelativeToolTip": "LojaNumrave\\Program.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAAADcAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-08T13:42:43.215Z",
               "EditorCaption": ""

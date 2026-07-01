@@ -21,7 +21,7 @@ while (vazhdo == true)
 
     Console.ForegroundColor = ConsoleColor.Magenta;
     Console.WriteLine("  Pikët tuaja: " + pike + " ⭐");
-    Console.WriteLine("Kam menduar një numër nga 1 deri 50...\n");
+    Console.WriteLine("Kam menduar një numër nga 1 deri 100...\n");
 
     while (mundesi > 0 && gjeti == false)
     {
