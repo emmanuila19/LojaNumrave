@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\bin\Debug\net8.0\LojaNumrave.exe
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\bin\Debug\net8.0\LojaNumrave.deps.json
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\bin\Debug\net8.0\LojaNumrave.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\bin\Debug\net8.0\LojaNumrave.dll
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\bin\Debug\net8.0\LojaNumrave.pdb
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.dll
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\refint\LojaNumrave.dll
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.pdb
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\LojaNumrave.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\LojaNumrave\LojaNumrave\obj\Debug\net8.0\ref\LojaNumrave.dll
